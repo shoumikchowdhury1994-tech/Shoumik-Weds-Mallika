@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>বিবাহের আমন্ত্রণ · শৌমিক ও মল্লিকা</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Noto+Serif+Bengali:wght@500;700&family=Hind+Siliguri:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#FDFBF7;--maroon:#8B1E24;--gold:#C59B27;--ink:#3a2323;box-sizing:border-box;
+ --alp:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='30'%3E%3Cg fill='none' stroke='%238B1E24' stroke-width='1.2'%3E%3Cellipse cx='22' cy='15' rx='3' ry='9'/%3E%3Cellipse cx='22' cy='15' rx='3' ry='9' transform='rotate(60 22 15)'/%3E%3Cellipse cx='22' cy='15' rx='3' ry='9' transform='rotate(120 22 15)'/%3E%3C/g%3E%3Ccircle cx='22' cy='15' r='2.2' fill='%23C59B27'/%3E%3Cg fill='%23C59B27'%3E%3Ccircle cx='0' cy='15' r='1.6'/%3E%3Ccircle cx='44' cy='15' r='1.6'/%3E%3C/g%3E%3C/svg%3E")}
+*,*::before,*::after{box-sizing:inherit}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;background:var(--ivory);color:var(--ink);font:17px/1.85 'Hind Siliguri',sans-serif;text-align:center;overflow-wrap:anywhere;
+ padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+h1,h2,.serif{font-family:'Noto Serif Bengali',serif;color:var(--maroon);margin:0;line-height:1.85}
+p{margin:0}
+.en{font-family:'Playfair Display',serif;line-height:1.5}
+/* lal-paar (red & white sari border) */
+.paar{height:14px;background:linear-gradient(#8B1E24 0 5px,#FDFBF7 5px 7px,#C59B27 7px 9px,#FDFBF7 9px 11px,#8B1E24 11px 14px)}
+.alp{height:30px;background:var(--alp) repeat-x center;margin:0 auto}
+.page{max-width:560px;margin:0 auto;padding:22px 14px}
+.frame{border:2px solid var(--gold);outline:2px solid var(--maroon);outline-offset:4px;padding:6px;background:#fff;border-radius:4px}
+.inner{border:1px solid var(--gold);padding:18px 14px 26px;background:radial-gradient(circle at 50% 0,#fff3d6 0,#fff 55%)}
+.nom{color:var(--maroon);font-weight:600;letter-spacing:.02em}
+/* Ganesh arch */
+.halo{position:relative;width:min(210px,62vw);margin:16px auto 6px}
+.halo::before{content:"";position:absolute;inset:-18px;border-radius:50%;background:radial-gradient(circle,rgba(197,155,39,.45),transparent 68%);animation:glow 4s ease-in-out infinite}
+.arch{position:relative;aspect-ratio:4/5;border-radius:999px 999px 12px 12px;border:3px solid var(--gold);outline:2px solid var(--maroon);outline-offset:3px;padding:5px;background:#fff;overflow:hidden}
+.arch img{width:100%;height:100%;object-fit:cover;border-radius:999px 999px 8px 8px;display:block}
+.ph{display:none;height:100%;border-radius:999px 999px 8px 8px;background:linear-gradient(#8B1E24,#6d171c);color:#E3BE5A;flex-direction:column;align-items:center;justify-content:center;font-family:'Noto Serif Bengali',serif}
+.ph i{font:normal 700 64px/1.1 serif}
+@keyframes glow{50%{transform:scale(1.07);opacity:.7}}
+.title{font-size:clamp(34px,11vw,52px);font-weight:700;margin-top:4px}
+.sub{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.to{margin:8px 0 4px;padding:14px 10px;border:1px dashed var(--gold);border-radius:12px;background:#fffaf0}
+.to b{display:block;font:700 clamp(22px,7vw,30px)/1.7 'Noto Serif Bengali',serif;color:var(--maroon)}
+.nm{font:700 clamp(26px,8.5vw,38px)/1.6 'Noto Serif Bengali',serif;color:var(--maroon)}
+.pre{color:var(--gold);font-weight:600}
+.par{font-size:14.5px;opacity:.9}
+.wed{font:700 22px/1.7 'Noto Serif Bengali',serif;color:var(--gold);margin:6px 0}
+.btn{display:inline-block;margin-top:18px;padding:13px 30px;border-radius:999px;background:var(--maroon);color:var(--ivory);text-decoration:none;font:600 18px/1.5 'Hind Siliguri',sans-serif;border:2px solid var(--gold);box-shadow:0 4px 12px rgba(139,30,36,.3)}
+.btn small{display:block;font:400 12px/1.4 'Playfair Display',serif;letter-spacing:.1em;opacity:.9}
+.rise{animation:rise .9s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="paar"></div>
+<div class="alp"></div>
+
+<main class="page">
+ <div class="frame rise"><div class="inner">
+
+  <p class="nom serif">॥ শ্রী শ্রী গণেশায় নমঃ ॥</p>
+  <div class="halo">
+   <div class="arch">
+    <img id="gimg" src="images/ganesh.jpg" alt="শ্রী গণেশ · Lord Ganesh">
+    <div class="ph" id="gph"><i>ॐ</i><span>শ্রী গণেশ</span></div>
+   </div>
+  </div>
+
+  <div class="alp" style="width:min(280px,80%)"></div>
+  <h1 class="title">বিবাহের আমন্ত্রণ</h1>
+  <p class="sub en">Wedding Invitation</p>
+
+  <p style="margin-top:14px">সবিনয় নিবেদন,</p>
+  <div class="to">
+   <span class="pre">সাদর আমন্ত্রণ</span>
+   <b id="toBn">সম্মানীয় অতিথিবৃন্দ ও পরিবারবর্গ</b>
+   <p class="en" id="toEn" style="font-size:15px">Dear Guests &amp; Family</p>
+  </div>
+  <p class="par" style="margin-top:6px">আমাদের পরিবারের এই শুভ পরিণয় অনুষ্ঠানে আপনি সপরিবারে সাদর আমন্ত্রিত। আপনার উপস্থিতি ও আশীর্বাদ একান্ত কাম্য।</p>
+
+  <div class="alp" style="width:min(280px,80%);margin-top:10px"></div>
+
+  <p class="pre">চিরঞ্জীব</p>
+  <h2 class="nm">শৌমিক চৌধুরী</h2>
+  <p class="par">শ্রী নীলরতন চৌধুরী ও শ্রীমতী সোনালী চৌধুরীর পুত্র<br>স্বর্গীয় নেপাল চন্দ্র চৌধুরী ও স্বর্গীয়া সরমা চৌধুরীর আশীর্বাদধন্য পৌত্র</p>
+
+  <p class="serif" style="font-size:24px;color:var(--gold);margin:6px 0">❀ শুভ পরিণয় ❀</p>
+
+  <p class="pre">সৌভাগ্যবতী</p>
+  <h2 class="nm">মল্লিকা দাস</h2>
+  <p class="par">শ্রী স্বপন কুমার দাস ও স্বর্গীয়া শ্রীমতী সরোজিনী দাসের কন্যা</p>
+
+  <div class="alp" style="width:min(280px,80%);margin-top:10px"></div>
+  <p class="wed">মঙ্গলবার, ৯ মার্চ ২০২৭ · সন্ধ্যা ৭:০০ থেকে</p>
+  <p class="par">আনন্দী পার্টি প্লট, কলোল, গুজরাত</p>
+  <p class="en" style="font-size:14px;opacity:.85;margin-top:4px">Shoumik Chowdhury &amp; Mallika Das</p>
+
+  <a class="btn" id="open" href="wedding-invitation.html">আমন্ত্রণপত্র দেখুন<small>OPEN INVITATION</small></a>
+ </div></div>
+</main>
+
+<div class="alp"></div>
+<div class="paar"></div>
+
+<script>
+// Personalised link:  index.html?to=Rahul%20Banerjee   (optionally &bn=রাহুল%20ব্যানার্জি)
+const q = new URLSearchParams(location.search);
+const to = (q.get('to') || '').trim().slice(0, 60), bn = (q.get('bn') || '').trim().slice(0, 60);
+if (to || bn) {
+  document.getElementById('toBn').textContent = (bn || to) + ' ও পরিবারবর্গ';
+  document.getElementById('toEn').textContent = 'Dear ' + (to || bn) + ' & Family';
+  document.getElementById('open').href = 'wedding-invitation.html?to=' + encodeURIComponent(to || bn);
+}
+// Fall back to an ornamental ॐ if the Ganesh photo is missing
+const gi = document.getElementById('gimg');
+const noImg = () => { gi.style.display = 'none'; document.getElementById('gph').style.display = 'flex'; };
+gi.addEventListener('error', noImg);
+if (gi.complete && !gi.naturalWidth) noImg();
+</script>
+</body>
+</html>
